@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.rawdataset/customer filter=lfs diff=lfs merge=lfs -text
+*.rawdataset/employee filter=lfs diff=lfs merge=lfs -text
+*.rawdataset/fact_table filter=lfs diff=lfs merge=lfs -text
+*.rawdataset/nuga_bank_transactions.csv filter=lfs diff=lfs merge=lfs -text
+*.rawdataset/transaction/ filter=lfs diff=lfs merge=lfs -text
+*.rawdataset/transformeddata/ filter=lfs diff=lfs merge=lfs -text
